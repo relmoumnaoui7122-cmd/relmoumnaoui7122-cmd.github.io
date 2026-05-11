@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Rida El Moumnaoui</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Feuille de style principale -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header id="header">
+    <nav class="navbar">
+      <span class="nav-logo">REM</span>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#education">Formation</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-photo-wrap">
+        <img src="assets/images/profile.jpg" alt="Photo de profil" class="hero-photo" id="profileImg" />
+      </div>
+      <div class="hero-text">
+        <p class="hero-label">Étudiant en Licence L2 · FSSM Marrakech</p>
+        <h1 class="hero-name">Rida <span>El Moumnaoui</span></h1>
+        <p class="hero-title">Étudiant en Informatique · Développeur Web</p>
+        <div class="hero-contacts">
+          <a href="mailto:rida.elmoumnaoui@usmba.ac.ma"><i class="fas fa-envelope"></i> rida.elmoumnaoui1@gamil.com</a>
+          <a href="tel:+212711061291"><i class="fas fa-phone"></i> 07 11 06 12 91</a>
+          <a href="https://www.linkedin.com/in/el-moumnaoui-rida" target="_blank"><i class="fab fa-linkedin"></i> EL MOUMNAOUI Rida</a>
+          <a href="https://github.com/rida-iac" target="_blank"><i class="fab fa-github"></i> rida-iac</a>
+          <a href="#"><i class="fas fa-map-marker-alt"></i> Marrakech, Maroc</a>
+        </div>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary">Me contacter</a>
+          <a href="#projects" class="btn btn-outline">Voir mes projets</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">À propos</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Étudiant en deuxième année de Licence Informatique à la Faculté des Sciences Semlalia de Marrakech (FSSM), j'ai 20 ans et je suis passionné par le développement web, les algorithmes et les nouvelles technologies. Curieux et déterminé, je construis des projets concrets qui allient logique et créativité.
+          </p>
+          <p>
+            En dehors du code, je m'intéresse à l'open source, à l'intelligence artificielle et au développement personnel. Je suis à la recherche de toute opportunité de stage ou de collaboration pour renforcer mes compétences sur le terrain.
+          </p>
+        </div>
+        <div class="about-cards">
+          <div class="info-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div><strong>Localisation</strong><br>Marrakech, Maroc</div>
+          </div>
+          <div class="info-card">
+            <i class="fas fa-graduation-cap"></i>
+            <div><strong>Formation</strong><br>L2 Informatique — FSSM</div>
+          </div>
+          <div class="info-card">
+            <i class="fas fa-birthday-cake"></i>
+            <div><strong>Âge</strong><br>20 ans</div>
+          </div>
+          <div class="info-card">
+            <i class="fas fa-phone"></i>
+            <div><strong>Téléphone</strong><br>07 11 06 12 91</div>
+          </div>
+          <div class="info-card">
+            <i class="fas fa-language"></i>
+            <div><strong>Langues</strong><br>Arabe · Français · Anglais</div>
+          </div>
+          <div class="info-card">
+            <i class="fas fa-briefcase"></i>
+            <div><strong>Disponibilité</strong><br>Stage été 2026</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Compétences</h2>
+      <div class="skills-grid">
+        <div class="skills-col">
+          <h3>Techniques</h3>
+          <!-- Les barres sont gérées par jQuery (main.js) -->
+          <div class="skill-item" data-level="85">
+            <div class="skill-label"><span>HTML / CSS</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="75">
+            <div class="skill-label"><span>JavaScript / jQuery</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="65">
+            <div class="skill-label"><span>React.js</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="60">
+            <div class="skill-label"><span>Python</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="50">
+            <div class="skill-label"><span>SQL / MySQL</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="55">
+            <div class="skill-label"><span>Git / GitHub</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+        <div class="skills-col">
+          <h3>Personnelles</h3>
+          <div class="skill-item" data-level="90">
+            <div class="skill-label"><span>Curiosité intellectuelle</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="80">
+            <div class="skill-label"><span>Travail en équipe</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="85">
+            <div class="skill-label"><span>Autonomie</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="70">
+            <div class="skill-label"><span>Communication</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="75">
+            <div class="skill-label"><span>Résolution de problèmes</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SkillBar React — 3e composant React visible (exigence prof) -->
+      <div style="margin-top: 56px;">
+        <h3 style="font-family: var(--font-display); color: var(--white); margin-bottom: 32px; font-size: 1.3rem;">
+          Outils &amp; Technologies <span style="font-family: var(--font-body); font-size: .8rem; color: var(--gold); font-weight:500; margin-left: 10px;">composant React</span>
+        </h3>
+        <div id="react-skillbars"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">Formation</h2>
+      <!-- Accordéon jQuery -->
+      <div class="accordion" id="educationAccordion">
+
+        <div class="acc-item">
+          <button class="acc-header">
+            <span class="acc-year">2024 – 2025</span>
+            <span class="acc-title">Licence L2 — Informatique</span>
+            <i class="fas fa-chevron-down acc-icon"></i>
+          </button>
+          <div class="acc-body">
+            <p><strong>Faculté des Sciences Semlalia — FSSM</strong> · Marrakech, Maroc</p>
+            <p>Algorithmique avancée, Bases de données, Développement web, Réseaux, Système d'exploitation Linux, Programmation orientée objet (Java, Python), Structures de données.</p>
+            <div class="acc-tags">
+              <span>Python</span><span>Java</span><span>SQL</span><span>HTML/CSS</span><span>Linux</span><span>C</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-header">
+            <span class="acc-year">2023 – 2024</span>
+            <span class="acc-title">Licence L1 — Informatique &amp; Maths</span>
+            <i class="fas fa-chevron-down acc-icon"></i>
+          </button>
+          <div class="acc-body">
+            <p><strong>Faculté des Sciences Semlalia — FSSM</strong> · Marrakech, Maroc</p>
+            <p>Introduction à la programmation (C, Python), Mathématiques discrètes, Algèbre linéaire, Logique, Probabilités et statistiques.</p>
+            <div class="acc-tags">
+              <span>C</span><span>Python</span><span>Maths</span><span>Logique</span><span>Probabilités</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-header">
+            <span class="acc-year">2023</span>
+            <span class="acc-title">Baccalauréat — Sciences Mathématiques</span>
+            <i class="fas fa-chevron-down acc-icon"></i>
+          </button>
+          <div class="acc-body">
+            <p><strong>Lycée</strong> · Marrakech, Maroc</p>
+            <p>Spécialité Sciences Mathématiques avec option Informatique. Obtenu avec succès, ouvrant la voie aux études supérieures scientifiques.</p>
+            <div class="acc-tags">
+              <span>Mathématiques</span><span>Physique</span><span>Informatique</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS (React mount point) ========== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Projets</h2>
+      <!-- React injecte les cartes projet ici -->
+      <div id="react-projects"></div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT (React mount point) ========== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <!-- React injecte le formulaire ici -->
+      <div id="react-contact"></div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p>© 2026 Rida El Moumnaoui · Construit avec <i class="fas fa-heart"></i> HTML, CSS, jQuery &amp; React</p>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+
+  <!-- jQuery CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- React + ReactDOM UMD -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.development.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.development.js"></script>
+
+  <!-- Babel standalone -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+
+  <!-- ===== COMPOSANTS REACT (3 composants fonctionnels avec props) ===== -->
+  <script type="text/babel">
+
+    /* ================================================
+       COMPOSANT 1 : ProjectCard
+       Props : icon, title, description, techs, githubUrl, index
+       ================================================ */
+    const ProjectCard = ({
+      icon        = 'fa-folder',
+      title       = 'Projet',
+      description = '',
+      techs       = [],
+      githubUrl   = '#',
+      index       = 0,
+    }) => {
+      const [visible, setVisible] = React.useState(false);
+      const ref = React.useRef(null);
+
+      React.useEffect(() => {
+        const obs = new IntersectionObserver(([e]) => {
+          if (e.isIntersecting) { setTimeout(() => setVisible(true), index * 180); obs.disconnect(); }
+        }, { threshold: 0.1 });
+        if (ref.current) obs.observe(ref.current);
+        return () => obs.disconnect();
+      }, []);
+
+      return (
+        <div ref={ref} className="project-card" style={{
+          opacity: visible ? 1 : 0,
+          transform: visible ? 'translateY(0)' : 'translateY(30px)',
+          transition: 'opacity .6s ease, transform .6s ease'
+        }}>
+          <div className="project-icon"><i className={`fas ${icon}`}></i></div>
+          <h3 className="project-title">{title}</h3>
+          <p className="project-desc">{description}</p>
+          <div className="project-tags">
+            {techs.map((t,i) => <span key={i}>{t}</span>)}
+          </div>
+          <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="project-link">
+            <i className="fab fa-github"></i> Voir sur GitHub
+            <i className="fas fa-arrow-right" style={{fontSize:'.75rem'}}></i>
+          </a>
+        </div>
+      );
+    };
+
+    /* ================================================
+       COMPOSANT 2 : SkillBar
+       Props : label, level, delay
+       ================================================ */
+    const SkillBar = ({ label = 'Compétence', level = 50, delay = 0 }) => {
+      const [animated, setAnimated] = React.useState(false);
+      const barRef = React.useRef(null);
+
+      React.useEffect(() => {
+        const observer = new IntersectionObserver(
+          ([entry]) => {
+            if (entry.isIntersecting) {
+              setTimeout(() => setAnimated(true), delay);
+              observer.disconnect();
+            }
+          },
+          { threshold: 0.3 }
+        );
+        if (barRef.current) observer.observe(barRef.current);
+        return () => observer.disconnect();
+      }, [delay]);
+
+      return (
+        <div className="skill-item" ref={barRef} style={{ marginBottom: '20px' }}>
+          <div style={{ display:'flex', justifyContent:'space-between', fontSize:'.85rem', fontWeight:'500', color:'var(--text)', marginBottom:'8px' }}>
+            <span>{label}</span>
+            <span style={{ color:'var(--gold)' }}>{animated ? `${level}%` : '0%'}</span>
+          </div>
+          <div style={{ height:'6px', background:'var(--border)', borderRadius:'99px', overflow:'hidden' }}>
+            <div style={{
+              width: animated ? `${level}%` : '0%',
+              height: '100%',
+              background: 'linear-gradient(90deg, var(--gold), var(--gold-light))',
+              borderRadius: '99px',
+              transition: 'width 1.2s cubic-bezier(.4,0,.2,1)',
+            }} />
+          </div>
+        </div>
+      );
+    };
+
+    /* ================================================
+       COMPOSANT 3 : ContactForm
+       Champs : Nom + Email + Sujet + Message
+       Validation jQuery : champs vides + format email
+       ================================================ */
+    const ContactForm = () => {
+      const [fields, setFields] = React.useState({ name:'', email:'', subject:'', message:'' });
+      const [errors, setErrors] = React.useState({});
+      const [sending, setSending] = React.useState(false);
+      const [submitted, setSubmitted] = React.useState(false);
+
+      const validate = () => {
+        /* Validation via window.validateCVForm (jQuery — main.js) */
+        if (window.validateCVForm) {
+          return window.validateCVForm(fields);
+        }
+        /* Fallback si jQuery pas encore prêt */
+        const errs = {};
+        if (!fields.name.trim())    errs.name    = 'Le nom est requis.';
+        if (!fields.email.trim())   errs.email   = "L'email est requis.";
+        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email.trim()))
+                                    errs.email   = 'Adresse email invalide.';
+        if (!fields.subject.trim()) errs.subject = 'Le sujet est requis.';
+        if (!fields.message.trim()) errs.message = 'Le message est requis.';
+        else if (fields.message.trim().length < 20)
+                                    errs.message = 'Message trop court (min 20 caractères).';
+        return { valid: Object.keys(errs).length === 0, errors: errs };
+      };
+
+      const onChange = e => {
+        const { name, value } = e.target;
+        setFields(p => ({...p, [name]: value}));
+        if (errors[name]) setErrors(p => ({...p, [name]: ''}));
+      };
+
+      const handleSubmit = () => {
+        const result = validate();
+        if (!result.valid) { setErrors(result.errors); return; }
+        setSending(true);
+        setTimeout(() => { setSending(false); setSubmitted(true); }, 1600);
+      };
+
+      if (submitted) return (
+        <div className="form-success">
+          <i className="fas fa-check-circle"></i>
+          <strong>Merci {fields.name} ! Message bien reçu 🎉</strong>
+          <p style={{marginTop:'8px', color:'var(--muted)', fontSize:'.9rem'}}>
+            Je vous répondrai dans les plus brefs délais.
+          </p>
+          <button className="btn btn-outline" style={{marginTop:'20px'}}
+            onClick={() => { setSubmitted(false); setFields({name:'',email:'',subject:'',message:''}); setErrors({}); }}>
+            Envoyer un autre message
+          </button>
+        </div>
+      );
+
+      return (
+        <div className="contact-form">
+          {/* Ligne Nom + Email */}
+          <div className="form-row">
+            <div className="form-group">
+              <label htmlFor="cf-name">Nom complet</label>
+              <input id="cf-name" type="text" name="name"
+                placeholder="Ex : Ahmed Benali"
+                value={fields.name} onChange={onChange}
+                className={errors.name ? 'error' : ''}
+                autoComplete="name" />
+              <span className="error-msg">{errors.name||''}</span>
+            </div>
+            <div className="form-group">
+              <label htmlFor="cf-email">Email</label>
+              <input id="cf-email" type="email" name="email"
+                placeholder="exemple@email.com"
+                value={fields.email} onChange={onChange}
+                className={errors.email ? 'error' : ''}
+                autoComplete="email" />
+              <span className="error-msg">{errors.email||''}</span>
+            </div>
+          </div>
+
+          {/* Sujet */}
+          <div className="form-group">
+            <label htmlFor="cf-subject">Sujet</label>
+            <input id="cf-subject" type="text" name="subject"
+              placeholder="Ex : Proposition de stage, Collaboration..."
+              value={fields.subject} onChange={onChange}
+              className={errors.subject ? 'error' : ''} />
+            <span className="error-msg">{errors.subject||''}</span>
+          </div>
+
+          {/* Message */}
+          <div className="form-group">
+            <label htmlFor="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="6"
+              placeholder="Bonjour Rida, je souhaite vous contacter au sujet de..."
+              value={fields.message} onChange={onChange}
+              className={errors.message ? 'error' : ''} />
+            <span className="error-msg">{errors.message||''}</span>
+          </div>
+
+          {/* Bouton */}
+          <div className="form-submit">
+            <button type="button" className="btn btn-primary" onClick={handleSubmit} disabled={sending}
+              style={{display:'flex', alignItems:'center', justifyContent:'center', gap:'10px'}}>
+              {sending
+                ? <React.Fragment><i className="fas fa-spinner fa-spin"></i> Envoi en cours…</React.Fragment>
+                : <React.Fragment><i className="fas fa-paper-plane"></i> Envoyer le message</React.Fragment>
+              }
+            </button>
+          </div>
+        </div>
+      );
+    };
+
+    /* ================================================
+       DONNÉES PROJETS
+       ================================================ */
+    const PROJECTS = [
+      {
+        icon:        'fa-terminal',
+        title:       'Gestion de Bibliothèque — C++',
+        description: 'Application console développée en C++ permettant de gérer un catalogue de livres : ajout, suppression, recherche par titre/auteur et tri alphabétique. Utilise la POO (classes, héritage, surcharge) et la gestion de fichiers pour la persistance des données.',
+        techs:       ['C++', 'POO', 'STL', 'Fichiers', 'Structures de données'],
+        githubUrl:   'https://github.com/rida-iac/bibliotheque-cpp',
+      },
+      {
+        icon:        'fa-list-check',
+        title:       'Application To-Do — JavaScript',
+        description: 'Application web de gestion de tâches interactive avec ajout, suppression, marquage comme terminé et filtrage par statut. Interface responsive avec animations jQuery et persistance via localStorage.',
+        techs:       ['JavaScript', 'jQuery', 'HTML5', 'CSS3', 'LocalStorage'],
+        githubUrl:   'https://github.com/rida-iac/todo-app-js',
+      },
+    ];
+
+    const TOOLS = [
+      { label: 'VS Code',    level: 90, delay: 0   },
+      { label: 'Git',        level: 70, delay: 100 },
+      { label: 'Linux/Bash', level: 65, delay: 200 },
+      { label: 'Figma',      level: 45, delay: 300 },
+    ];
+
+    /* ================================================
+       SECTION PROJETS
+       ================================================ */
+    const ProjectsSection = () => (
+      <div className="projects-grid">
+        {PROJECTS.map((p,i) => (
+          <ProjectCard key={i} index={i} icon={p.icon} title={p.title}
+            description={p.description} techs={p.techs} githubUrl={p.githubUrl} />
+        ))}
+      </div>
+    );
+
+    /* ================================================
+       SECTION CONTACT
+       ================================================ */
+    const ContactSection = () => (
+      <div className="contact-wrap">
+        <div className="contact-info">
+          <h3>Travaillons ensemble</h3>
+          <p>Étudiant L2 Informatique à la FSSM Marrakech, je suis disponible pour un stage, une collaboration ou tout projet web.</p>
+          <div className="contact-links">
+            <a href="mailto:rida.elmoumnaoui@usmba.ac.ma"><i className="fas fa-envelope"></i> rida.elmoumnaoui1@gmail.com</a>
+            <a href="tel:+212711061291"><i className="fas fa-phone"></i> 07 11 06 12 91</a>
+            <a href="https://www.linkedin.com/in/el-moumnaoui-rida" target="_blank" rel="noopener noreferrer">
+              <i className="fab fa-linkedin"></i> EL MOUMNAOUI Rida
+            </a>
+            <a href="https://github.com/rida-iac" target="_blank" rel="noopener noreferrer">
+              <i className="fab fa-github"></i> github.com/rida-iac
+            </a>
+          </div>
+        </div>
+        <ContactForm />
+      </div>
+    );
+
+    /* ================================================
+       SECTION SKILL BARS (composant SkillBar)
+       ================================================ */
+    const SkillBarsSection = () => (
+      <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fit, minmax(220px, 1fr))', gap:'0 48px' }}>
+        {TOOLS.map((t,i) => (
+          <SkillBar key={i} label={t.label} level={t.level} delay={t.delay} />
+        ))}
+      </div>
+    );
+
+    /* ================================================
+       MONTAGE REACT
+       ================================================ */
+    window.addEventListener('DOMContentLoaded', () => {
+      const rp = document.getElementById('react-projects');
+      const rc = document.getElementById('react-contact');
+      const rs = document.getElementById('react-skillbars');
+      if (rp) ReactDOM.createRoot(rp).render(<ProjectsSection />);
+      if (rc) ReactDOM.createRoot(rc).render(<ContactSection />);
+      if (rs) ReactDOM.createRoot(rs).render(<SkillBarsSection />);
+    });
+
+    if (document.readyState !== 'loading') {
+      const rp = document.getElementById('react-projects');
+      const rc = document.getElementById('react-contact');
+      const rs = document.getElementById('react-skillbars');
+      if (rp && !rp.hasChildNodes()) ReactDOM.createRoot(rp).render(<ProjectsSection />);
+      if (rc && !rc.hasChildNodes()) ReactDOM.createRoot(rc).render(<ContactSection />);
+      if (rs && !rs.hasChildNodes()) ReactDOM.createRoot(rs).render(<SkillBarsSection />);
+    }
+
+  </script>
+
+  <!-- jQuery & logique principale -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
